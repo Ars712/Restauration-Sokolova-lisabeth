@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="fr" class="page">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Principale</title>
+    <link rel="stylesheet" href="css/style.min.css" />
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon" />
+  </head>
+
+  <body class="page__body container">
+    <div class="page__wrapper">
+      <header class="page-header">
+        <div class="page-header__logo">
+          <picture>
+            <source type="image/webp" srcset="img/logo_liza.webp, img/logo_liza@2x.webp 2x">
+            <img src="img/logo_liza.png" srcset="img/logo_liza@2x.png 2x"  alt="website logo" width="35" height="53">
+          </picture>
+        </div>
+        <div class="page-header__naming">
+          <h1 class="visually-hidden">Site-portefeuille de la restauratrice de détrempe et de peinture à l'huile Sokolova Elizaveta Petrovna</h1>
+          <h2 class="page-header__title">Restauration d'art</h2>
+          <h3 class="page-header__author">Sokolova Élisabeth</h2>
+        </div>
+        <div class="page-header__button burger-button">
+          <div class="burger-button__burger">
+            <span></span>
+          </div>
+        </div>
+        <nav class="page-header__nav main-nav">
+          <ul class="main-nav__list">
+            <li class="main-nav__item">
+              <a class="main-nav__link" href="index.html">
+            Principale</a>
+            </li>
+            <li class="main-nav__item">
+              <a class="main-nav__link" href="biography.html">
+            Biographie</a>
+            </li>
+            
+            <li class="main-nav__item">
+              <a class="main-nav__link" href="works.html">
+            Sélection
+               de travaux de restauration
+              </a>
+            </li>
+            <li class="main-nav__item">
+              <a class="main-nav__link" href="contacts.html">
+            Coordonnées</a>
+            </li>
+          </ul>
+        </nav>
+      </header>
+      <main class="page-works margin-both">
+        <div class="blog">
+          <div class="blog__filter">
+            <span>Filtre</span>
+          </div>
+          <asside class="blog-menu">
+            <div class="blog-menu__search search">
+              <form class="search__label">
+                <input type="search" class="search__input">
+                <button type="button" class="search__button">
+                  <svg class="search__svg" width="20" height="20">
+                    <circle r="4.5" cx="10" cy="7"></circle>
+                    <line x1="13.5" y1="11" x2="19" y2="18"></line>
+                  </svg>
+                </button>
+              </form>
+            </div>
+            <ul class="blog-menu__list">
+              <li class="blog-menu__item">
+                <a href="">Техника реставрации</a>
+              </li>
+              <li class="blog-menu__item">
+                <a href="">Как отличить подделку</a>
+              </li>
+              <li class="blog-menu__item">
+                <a href="">научные статьи</a>
+              </li>
+            </ul>
+          </asside>
+          <section class="article">
+            <h2 class="article__title">статья №1</h2>
+            <p class="article__text">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Eaque doloribus, eum odio fugit earum maiores iusto dicta enim optio, a vel iste saepe temporibus? Omnis dolorem rerum eveniet perspiciatis quisquam.
+            Minima voluptatum voluptatem quo laudantium exercitationem consectetur sequi, et totam deleniti, nihil corporis? Modi quae odit porro eveniet impedit similique laboriosam, a quo fugit, tempore illum quisquam mollitia, rerum ut.
+            Distinctio quia temporibus adipisci hic iure enim cupiditate. Tempore ea magni quam sapiente exercitationem quos autem aut beatae voluptate! Sapiente pariatur earum eveniet! Sapiente consectetur commodi id provident excepturi animi?
+            Culpa molestias quis maxime perferendis accusamus libero, esse sequi atque vel aspernatur quidem sapiente? Quidem praesentium nobis libero sunt, excepturi quo accusantium. Aut nesciunt velit quam ipsam aliquid. Veniam, fugit.
+            Corporis natus aspernatur nam aliquid dolor, fuga voluptate delectus soluta nemo earum alias unde tempore maxime velit veritatis minima. Officia possimus quo sed dolor quis magni ad explicabo commodi quae.
+            Commodi architecto laborum voluptate exercitationem autem! Soluta sint illo unde tempore at repellendus laborum sed cumque labore, voluptatibus ipsum ullam, quos corporis. Consequuntur, expedita corrupti qui incidunt similique excepturi impedit?
+            Quasi voluptatibus velit, vitae autem aspernatur necessitatibus soluta non commodi eum quam repellat aliquam quaerat ea? Expedita nobis porro itaque dolorem facilis quisquam ipsam iusto aliquam vel, dolorum maxime veritatis?
+            Odit voluptate modi distinctio corrupti, impedit optio quidem aspernatur. Exercitationem saepe, necessitatibus tenetur autem pariatur modi harum, ipsum, quasi voluptatum veritatis dolorem voluptas fuga totam numquam fugiat assumenda! Dolores, quibusdam!
+            Voluptatem beatae ratione nobis quia, quo totam corporis, aperiam facere illo ex sequi officia. Voluptas sit nostrum, itaque quidem, necessitatibus, nesciunt culpa hic libero quos ullam at fugit exercitationem tempora?</p>
+          </section>
+        </div>
+      </main>
+      <footer class="page-footer">
+        <div class="page-footer__contact">
+          <a href="tel:+33745090761" class="page-footer__phone link">
+              <svg width="20" height="20">
+                  <use xlink:href="img/sprite.svg#icons8-phone"></use>
+              </svg>
+              <p>+33745090761</p>
+          </a>
+          <a href="mailto:sokolova.artrestoration@gmail.com" class="page-footer__mail link">
+              <svg width="20" height="20">
+                  <use xlink:href="img/sprite.svg#empty-email-svgrepo-com"></use>
+              </svg>
+              <p>sokolova.artrestoration@gmail.com</p>
+          </a>
+        </div>
+        <div class="page-footer__creator">
+          <p class="">&#169; Sokolov Arseny sokolov.arseny7@gmail.com</p>
+        </div>
+    </footer>
+    </div>
+    <script src="js/script.min.js"></script>
+  </body>
+</html>
